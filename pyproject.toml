@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hedgeresearch"
+version = "1.0.0"
+description = "Statistical-arbitrage research pipeline: cointegration scans, Kalman hedge ratios, OU thresholds, walk-forward validation and a study of why pairs break down."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scipy>=1.9",
+  "statsmodels>=0.13",
+  "matplotlib>=3.6",
+]
+
+[project.optional-dependencies]
+data = ["yfinance>=0.2.40"]
+fast = ["numba>=0.57"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+  "ignore:adfuller currently returns",
+  "ignore:Casting complex values to real",
+]

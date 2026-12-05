@@ -1,0 +1,10 @@
+.env*
+*.pem
+*.key
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+node_modules/
+results/cache/
