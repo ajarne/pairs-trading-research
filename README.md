@@ -2,7 +2,7 @@
 
 Eight trading rules selected pairs using past prices, then traded them in the following six months. **None delivered a positive net return** in this study. For example, the static Engle-Granger rule had a gross Sharpe near 0.01 and a net Sharpe of -0.13; adding a more responsive hedge did not solve the cost problem.
 
-This public extract includes the numerical code, synthetic-data tests and [aggregate results](results/strategy-summary.csv) for 52 walk-forward periods. It does not redistribute the underlying vendor prices. The historical table is a saved research result; the tests below reproduce the mechanics, not the historical dataset.
+The [Monte Carlo experiments](src/hedgeresearch/experiments/monte_carlo.py), [historical study](src/hedgeresearch/experiments/empirical.py), downloader and [aggregate results](results/strategy-summary.csv) for 52 walk-forward periods are included. Vendor prices are not redistributed. To run on your own history, use `bash get_data.sh`, then `python scripts/06_validate_data.py` and `python scripts/02_empirical.py`. A fresh download need not reproduce the original price snapshot.
 
 ## Where to start
 1. [Form the pairs](src/hedgeresearch/scan.py): use the formation window to screen eligible pairs and estimate the relationships.

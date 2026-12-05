@@ -1,0 +1,11 @@
+# Core (analysis, tests, figures)
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+statsmodels>=0.13
+matplotlib>=3.6
+pytest>=7
+# Data download
+yfinance>=0.2.40
+# Optional but recommended: ~50x faster Kalman filter (the code falls back to pure Python without it)
+numba>=0.57

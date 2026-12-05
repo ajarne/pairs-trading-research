@@ -1,0 +1,3 @@
+# Minimal dependencies for scripts/00_download_data.py
+pandas>=1.3
+yfinance>=0.2.40

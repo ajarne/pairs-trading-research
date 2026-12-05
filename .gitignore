@@ -8,3 +8,6 @@ __pycache__/
 *.egg-info/
 node_modules/
 results/cache/
+data/raw/
+data/processed/
+results/logs/
